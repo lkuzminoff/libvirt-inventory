@@ -1,0 +1,10 @@
+<domain type="kvm">
+  <name>db-lab</name>
+  <memory unit="GiB">8</memory>
+  <vcpu current="2">4</vcpu>
+  <devices>
+    <disk device="disk"/>
+    <disk device="cdrom"/>
+    <interface type="bridge"/>
+  </devices>
+</domain>
